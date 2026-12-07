@@ -8,27 +8,26 @@ Bai thuc hanh mon: Linux va lap trinh ma nguon mo.
 - Ma sinh vien: 2400166
 - Lop: K4818 - CNTT1
 
-## Cau truc du an
+## Cau truc thu muc
 
 ```
 vinh_2400166/
-|-- data/
+|-- dulieu/
+|   |-- nhanvien/
+|   |-- luong/
 |   |-- nhanvien.csv
-|   `-- nhanvien1.csv
-|-- result/
-|   |-- ketqua_thunhap.txt
-|   |-- luong.csv
+|   |-- nhanvien1.csv
 |   |-- nhanvien_full.csv
-|   `-- nhanvien_top.csv
-|-- src/
-|   |-- songuyento.py
-|   `-- thunhap.sh
-|-- tests/
-|   `-- test_songuyento.py
-|-- README.md
-|-- LICENSE
-`-- .gitignore
+|   |-- nhanvien_top.csv
+|   `-- luong.csv
+`-- Ngonngu/
+    |-- python/
+    |   `-- songuyento.py
+    `-- shell/
+        `-- thunhap.sh
 ```
+
+Ngoai ra repo con co `README.md`, `LICENSE` va `.gitignore`.
 
 ## Cau 1 - Cay thu muc
 
@@ -39,21 +38,20 @@ mkdir -p ~/vinh_2400166/Ngonngu/shell ~/vinh_2400166/Ngonngu/python
 
 ## Chuc nang
 
-- Cau 2: tao `data/nhanvien.csv` voi cac truong Ho ten, Phong ban, Luong, Thuong.
-  - `result/luong.csv`: lay cot Ho ten va Luong.
-  - `result/nhanvien_top.csv`: lay 2 dong dau cua nhanvien.csv.
-- Cau 3: noi `data/nhanvien1.csv` vao `data/nhanvien.csv` thanh `result/nhanvien_full.csv`.
-- Cau 4: `src/thunhap.sh` tinh tong tien Luong + Thuong cho tung nhan vien va luu vao `result/ketqua_thunhap.txt`.
-- Cau 5: `src/songuyento.py` nhap mot so nguyen va kiem tra co phai so nguyen to khong.
+- Cau 2: tao `dulieu/nhanvien.csv` voi cac truong Ho ten, Phong ban, Luong, Thuong.
+  - `dulieu/luong.csv`: lay cot Ho ten va Luong.
+  - `dulieu/nhanvien_top.csv`: lay 2 dong dau cua nhanvien.csv.
+- Cau 3: noi `dulieu/nhanvien1.csv` vao `dulieu/nhanvien.csv` thanh `dulieu/nhanvien_full.csv`.
+- Cau 4: `Ngonngu/shell/thunhap.sh` tinh tong tien Luong + Thuong cho tung nhan vien.
+- Cau 5: `Ngonngu/python/songuyento.py` nhap mot so nguyen va kiem tra co phai so nguyen to khong.
 
 ## Cach chay
 
 Tu thu muc goc du an:
 
 ```bash
-bash src/thunhap.sh
-python3 src/songuyento.py
-python3 tests/test_songuyento.py
+bash Ngonngu/shell/thunhap.sh
+python3 Ngonngu/python/songuyento.py
 ```
 
 ## Lenh Git da su dung
@@ -81,8 +79,5 @@ Do Van E: 10500000 VND
 Nhap mot so nguyen: 17
 17 la so nguyen to
 ```
-
-Ket quả tren cung duoc luu trong `result/ketqua_thunhap.txt`.
-Kiem tra: `python3 tests/test_songuyento.py` -> `All tests passed!`
 
 Repository: https://github.com/hangalenh96-ctrl/vinh_2400166

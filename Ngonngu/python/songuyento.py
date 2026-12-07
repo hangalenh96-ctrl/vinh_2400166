@@ -14,13 +14,8 @@ def la_so_nguyen_to(n):
     return True
 
 
-def main():
-    n = int(input("Nhap mot so nguyen: "))
-    if la_so_nguyen_to(n):
-        print(n, "la so nguyen to")
-    else:
-        print(n, "khong la so nguyen to")
-
-
-if __name__ == "__main__":
-    main()
+n = int(input("Nhap mot so nguyen: "))
+if la_so_nguyen_to(n):
+    print(n, "la so nguyen to")
+else:
+    print(n, "khong la so nguyen to")
